@@ -87,9 +87,9 @@ def main():
     #print(point1.GetInterPointDistance(point2))
     #slice1 = Slice(2, 450, 600, 10)
     #slice1.printPoints()
-    resolution = int(input("Enter resolution"))
+    resolution = int(input("Enter resolution \nRecommended 50 to 150\n"))
     slices = resolution
-    coneRadius = 962
+    coneRadius = int(input("Enter cone radius \nRecommended 962\n"))
     coneHeight = math.sqrt((1000**2)-(coneRadius**2))
     slicePointDist = coneRadius/resolution
     cone1 = Cone(coneHeight, coneRadius, slices, slicePointDist)
