@@ -1,5 +1,5 @@
 import numpy as np
-from scipy.optimize import 
+from scipy.optimize import optimize
 
 R, u0, K = 1000, 2, 0.6
 
@@ -21,3 +21,16 @@ t1 = np.pi * r / u0
 
 print(f"{A:.16g}, {t1:.16g}")
 print(f"{r:.16g}")
+#------------------------------------------------------------------------------------
+theta = np.pi * np.cos(alpha) / 2
+
+phi_tot = np.pi * r / R #total angular span
+
+def T(H):
+    rho  = R - H / np.sin(alpha) #remaining radial distance from the top after traveling a vertical distance H down a slope at incline alpha
+    beta = np.arccos(rho / R) 
+
+work n progess
+   
+
+
